@@ -8,3 +8,4 @@ Ceci est le dépôt GitHub officiel de la boutique Altitude Zéro, située au 18
 Remarque importante : le contenu utilisateur de l’ancien script est protégé par le droit d’auteur, dont je ne suis pas propriétaire. Ce droit appartient aux deux propriétaires et fondateurs d’Altitude Zéro Arras, Melvin Dhaussy et Quentin Legrand. Quant à la plateforme d’hébergement, tous les droits de propriété intellectuelle restent la propriété d’Odoo SA.
 
 New script in progress until around the 1st of September 2026
+The script will be public only after December 25th 2026.
