@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altitude Zéro – Running & Trail</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", Arial, sans-serif;
+            background: #fafafa;
+            color: #222;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+            background: white;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header img {
+            height: 55px;
+        }
+
+        .lang-switch {
+            display: flex;
+            gap: 10px;
+        }
+
+        .lang-switch img {
+            width: 32px;
+            height: 22px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section h2 {
+            color: #0a3d62;
+            margin-bottom: 10px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 260px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+        }
+
+        footer {
+            margin-top: 60px;
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Language handling */
+        .en { display: none; }
+    </style>
+
+    <script>
+        function switchLang(lang) {
+            const fr = document.querySelectorAll('.fr');
+            const en = document.querySelectorAll('.en');
+
+            if (lang === 'fr') {
+                fr.forEach(el => el.style.display = 'block');
+                en.forEach(el => el.style.display = 'none');
+            } else {
+                fr.forEach(el => el.style.display = 'none');
+                en.forEach(el => el.style.display = 'block');
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <img src="LOGO.png" alt="Altitude Zéro Logo"> <!-- Replace with actual logo filename -->
+
+    <div class="lang-switch">
+        <img src="https://flagcdn.com/w40/fr.png" onclick="switchLang('fr')" alt="Français">
+        <img src="https://flagcdn.com/w40/gb.png" onclick="switchLang('en')" alt="English">
+    </div>
+</header>
+
+<!-- ===================== SECTION: AVANTAGES ===================== -->
+
+<div class="section">
+    <h2 class="fr">Découvrez nos trois principaux avantages</h2>
+    <h2 class="en">Discover our three main advantages</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3 class="fr">1 — Des marques leaders dans le monde du running</h3>
+            <h3 class="en">1 — Leading brands in the running world</h3>
+
+            <p class="fr">
+                Hoka, Salomon, Saucony, On, Altra, Merrell, Craft, La Sportiva…<br>
+                Des marques incontournables du running et de la randonnée.<br>
+                Que vous soyez runner occasionnel ou athlète confirmé, retrouvez en magasin un large choix de références.
+            </p>
+
+            <p class="en">
+                Hoka, Salomon, Saucony, On, Altra, Merrell, Craft, La Sportiva…<br>
+                The most trusted brands in running and hiking.<br>
+                Whether you're a casual runner or a seasoned athlete, you'll find a wide selection of top-tier models.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 class="fr">2 — Une question, un problème ?</h3>
+            <h3 class="en">2 — A question, a problem?</h3>
+
+            <p class="fr">
+                En boutique, du lundi au samedi, ou via nos réseaux sociaux et e‑mails, une équipe de passionnés est là pour vous accompagner.<br>
+                Vous nous retrouvez également sur de nombreux événements trail et running du secteur.
+            </p>
+
+            <p class="en">
+                In store, Monday to Saturday, or through our social networks and e‑mails, our team is here to help you.<br>
+                You’ll also find us at many trail and running events in the region.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 class="fr">3 — S’il y a un doute, il n’y a pas de doute</h3>
+            <h3 class="en">3 — If there’s doubt, there’s no doubt</h3>
+
+            <p class="fr">
+                Après une analyse de foulée, validez votre choix grâce à un test terrain.<br>
+                Si, lors de la première sortie (6–7 km), la paire ne vous convient pas, nous la reprenons sans difficulté.
+            </p>
+
+            <p class="en">
+                After your gait analysis, validate your choice with a real-world test.<br>
+                If during your first run (6–7 km) the shoes don’t feel right, we’ll take them back without any issue.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<!-- ===================== SECTION: ANALYSE DE FOULÉE ===================== -->
+
+<div class="section">
+    <h2 class="fr">Analyse de foulée / biomécanique de course</h2>
+    <h2 class="en">Gait analysis / Running biomechanics</h2>
+
+    <p class="fr">
+        Ne vous posez plus de questions concernant le drop, le stack ou la pronation.<br>
+        Analyse de foulée gratuite et sans rendez‑vous pour réduire le risque de blessures.
+    </p>
+
+    <p class="en">
+        Stop worrying about drop, stack height or pronation.<br>
+        Free, no‑appointment gait analysis to help reduce injury risk.
+    </p>
+</div>
+
+<!-- ===================== SECTION: PRODUITS ===================== -->
+
+<div class="section">
+    <h2 class="fr">La perle rare pour chacun d’entre vous</h2>
+    <h2 class="en">The perfect pair for everyone</h2>
+
+    <p class="fr">
+        Plus de 50 références et plus de 500 paires disponibles en magasin.<br>
+        Nutrition, textile, montres, BD running… et bien plus encore.
+    </p>
+
+    <p class="en">
+        More than 50 shoe models and over 500 pairs available.<br>
+        Nutrition, apparel, sports watches, running comics… and much more.
+    </p>
+</div>
+
+<!-- ===================== SECTION: COMMUNAUTÉ ===================== -->
+
+<div class="section">
+    <h2 class="fr">Bien plus qu’un magasin, une envie de partager</h2>
+    <h2 class="en">More than a store — a desire to share</h2>
+
+    <p class="fr">
+        Tests produits, découvertes, sorties running… autant d’occasions pour échanger autour de notre passion commune.
+    </p>
+
+    <p class="en">
+        Product tests, discoveries, group runs… many opportunities to connect around our shared passion.
+    </p>
+</div>
+
+<!-- ===================== SECTION: À PROPOS ===================== -->
+
+<div class="section">
+    <h2 class="fr">À propos de nous</h2>
+    <h2 class="en">About us</h2>
+
+    <p class="fr">
+        Altitude Zero, c’est avant tout deux jeunes passionnés : Quentin et Melvin.<br>
+        Passionnés par la biomécanique de course et l’analyse de foulée, nous vous accueillons dans notre boutique d’Arras.
+    </p>
+
+    <p class="en">
+        Altitude Zero is the story of two young enthusiasts: Quentin and Melvin.<br>
+        Passionate about running biomechanics and gait analysis, we welcome you to our shop in Arras.
+    </p>
+</div>
+
+<footer>
+    © 2026 Altitude Zéro — Arras, Hauts‑de‑France
+</footer>
+
+</body>
+</html>
