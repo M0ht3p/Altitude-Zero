@@ -10,3 +10,7 @@ Remarque importante : le contenu utilisateur de l’ancien script est protégé
 New script in progress until around the 1st of September 2026
 
 The script will be working in December 2026
+
+Logo and may also be subject to copyrights owner by Melvin Dhaussy and Quentin Legrand
+
+As for the new scripts, all intellectual properties remain with us.
