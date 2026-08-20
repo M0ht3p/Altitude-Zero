@@ -1,236 +1,149 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Altitude Zéro – Running & Trail</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: "Inter", Arial, sans-serif;
-            background: #fafafa;
-            color: #222;
-        }
-
-        header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 15px 30px;
-            background: white;
-            border-bottom: 1px solid #ddd;
-        }
-
-        header img {
-            height: 55px;
-        }
-
-        .lang-switch {
-            display: flex;
-            gap: 10px;
-        }
-
-        .lang-switch img {
-            width: 32px;
-            height: 22px;
-            cursor: pointer;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
-
-        .section {
-            max-width: 900px;
-            margin: 50px auto;
-            padding: 0 20px;
-        }
-
-        .section h2 {
-            color: #0a3d62;
-            margin-bottom: 10px;
-        }
-
-        .cards {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
-        .card {
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            flex: 1;
-            min-width: 260px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.08);
-        }
-
-        footer {
-            margin-top: 60px;
-            background: #0a3d62;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        /* Language handling */
-        .en { display: none; }
-    </style>
-
-    <script>
-        function switchLang(lang) {
-            const fr = document.querySelectorAll('.fr');
-            const en = document.querySelectorAll('.en');
-
-            if (lang === 'fr') {
-                fr.forEach(el => el.style.display = 'block');
-                en.forEach(el => el.style.display = 'none');
-            } else {
-                fr.forEach(el => el.style.display = 'none');
-                en.forEach(el => el.style.display = 'block');
-            }
-        }
-    </script>
-</head>
-
-<body>
-
-<header>
-    <img src="LOGO.png" alt="Altitude Zéro Logo"> <!-- Replace with actual logo filename -->
-
-    <div class="lang-switch">
-        <img src="https://flagcdn.com/w40/fr.png" onclick="switchLang('fr')" alt="Français">
-        <img src="https://flagcdn.com/w40/gb.png" onclick="switchLang('en')" alt="English">
-    </div>
-</header>
-
-<!-- ===================== SECTION: AVANTAGES ===================== -->
-
-<div class="section">
-    <h2 class="fr">Découvrez nos trois principaux avantages</h2>
-    <h2 class="en">Discover our three main advantages</h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3 class="fr">1 — Des marques leaders dans le monde du running</h3>
-            <h3 class="en">1 — Leading brands in the running world</h3>
-
-            <p class="fr">
-                Hoka, Salomon, Saucony, On, Altra, Merrell, Craft, La Sportiva…<br>
-                Des marques incontournables du running et de la randonnée.<br>
-                Que vous soyez runner occasionnel ou athlète confirmé, retrouvez en magasin un large choix de références.
-            </p>
-
-            <p class="en">
-                Hoka, Salomon, Saucony, On, Altra, Merrell, Craft, La Sportiva…<br>
-                The most trusted brands in running and hiking.<br>
-                Whether you're a casual runner or a seasoned athlete, you'll find a wide selection of top-tier models.
-            </p>
+<t name="Homepage" t-name="website.homepage">
+    <t t-call="website.layout" pageName.f="homepage">
+        <div id="wrap" class="oe_structure">
+            <section class="s_banner_product o_cc o_cc5 parallax o_colored_level pt4 pb0 oe_img_bg o_bg_img_center o_bg_img_origin_border_box" data-scroll-background-ratio="0.2" data-parallax-type="zoom_out" data-snippet="s_banner_product" data-name="Bannière collection" id="Explorez-notre-nouvelle-collection" data-anchor="true" style="background-image: url(&quot;/web/image/1449-b6f100e2/499937243_122131903934762111_4160192263910983990_n.webp&quot;);" data-attachment-id="1448" data-format-mimetype="image/webp" data-resize-width="1670" data-original-id="1448" data-original-src="/web/image/1448-b6f100e2/499937243_122131903934762111_4160192263910983990_n.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                <span class="s_parallax_bg_wrap">
+                    <span class="s_parallax_bg oe_img_bg o_bg_img_center o_bg_img_origin_border_box" style="background-image: url(&quot;/web/image/602-b6f100e2/499937243_122131903934762111_4160192263910983990_n.webp&quot;); top: -20px; bottom: -20px; transform: scale(1.097);" data-attachment-id="601" data-format-mimetype="image/webp" data-resize-width="1920" data-original-id="601" data-original-src="/web/image/601-b6f100e2/499937243_122131903934762111_4160192263910983990_n.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp"/>
+                </span>
+                <div class="o_we_bg_filter" style="background-image: linear-gradient(rgba(0, 0, 0, 0.15) 50%, rgba(0, 0, 0, 0.5) 85%);"/>
+                <div class="container">
+                    <div class="row o_grid_mode" data-row-count="15">
+                        <div class="o_grid_item g-col-lg-6 col-lg-6 o_colored_level g-height-5" style="--grid-item-padding-x: 32px; --grid-item-padding-y: 32px; z-index: 1; grid-area: 1 / 1 / 6 / 7;">
+                            <h2 class="display-3-fs">Explorez notre nouvelle collection</h2>
+                        </div>
+                        <div class="o_grid_item g-col-lg-4 o_colored_level g-height-4 col-lg-4" style="grid-area: 12 / 1 / 16 / 5; --grid-item-padding-y: 32px; --grid-item-padding-x: 32px; z-index: 2;">
+                            <p class="lead">Des équipements de qualité. Des marques renommées. Performance garantie. Découvrez notre nouvelle collection d'équipement de running, conçue pour améliorer votre expérience sportive.</p>
+                        </div>
+                        <div class="o_grid_item g-height-4 g-col-lg-4 col-lg-4 o_colored_level" style="grid-area: 12 / 9 / 16 / 13;text-align: right;z-index: 3">
+                            <a class="btn-lg btn btn-secondary" href="/shop">Acheter maintenant</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="s_ecomm_categories_showcase o_cc o_cc1 equal-layout pt0 pb0 o_colored_level" data-snippet="s_ecomm_categories_showcase" data-name="Vitrine de catégories">
+                <div class="container-fluid">
+                    <div class="s_ecomm_categories_showcase_title d-none oe_unremovable">
+                        <h2>Découvrez nos points forts</h2>
+                    </div>
+                    <div class="s_ecomm_categories_showcase_wrapper d-flex gap-4">
+                        <div class="s_ecomm_categories_showcase_block o_cc o_cc5 oe_img_bg rounded-0 o_colored_level o_bg_img_center o_bg_img_origin_border_box" data-name="Category" style="background-image: url(&quot;/web/image/1451-fb32af85/mur%20de%20chaussure.webp&quot;); background-position: 15% 50%;" data-attachment-id="316" data-format-mimetype="image/webp" data-resize-width="962" data-original-id="316" data-original-src="/web/image/316-921c9116/mur%20de%20chaussure.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                            <div class="o_we_bg_filter bg-black-25"/>
+                            <div class="s_ecomm_categories_showcase_row d-flex">
+                                <div class="s_ecomm_categories_showcase_content d-flex flex-column text-start justify-content-end">
+                                    <h2 class="h4-fs">Chaussures</h2>
+                                    <p>
+                                        <a href="/shop" role="button" class="o_translate_inline btn btn-secondary">Tout afficher</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="s_ecomm_categories_showcase_block o_cc o_cc5 oe_img_bg rounded-0 o_colored_level o_bg_img_center o_bg_img_origin_border_box" data-name="Category" style="background-image: url(&quot;/web/image/1452-d3720425/nutrition.webp&quot;); background-position: 15% 50%;" data-attachment-id="1450" data-format-mimetype="image/webp" data-resize-width="962" data-original-id="1450" data-original-src="/web/image/1450-3050758f/nutrition.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                            <div class="o_we_bg_filter bg-black-25"/>
+                            <div class="s_ecomm_categories_showcase_row d-flex">
+                                <div class="s_ecomm_categories_showcase_content d-flex flex-column text-start justify-content-end">
+                                    <h2 class="h4-fs">Nutrition</h2>
+                                    <p>
+                                        <a role="button" class="o_translate_inline btn btn-secondary" href="#">Tout afficher</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="s_ecomm_categories_showcase_block o_cc o_cc5 oe_img_bg rounded-0 o_colored_level o_bg_img_center o_bg_img_origin_border_box" data-name="Category" style="background-image: url(&quot;/web/image/1454-b1d5376f/593865337_122166178418762111_5489507632309691783_n.webp&quot;); background-position: 15% 50%;" data-attachment-id="1453" data-format-mimetype="image/webp" data-resize-width="962" data-original-id="1453" data-original-src="/web/image/1453-024f0ee3/593865337_122166178418762111_5489507632309691783_n.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                            <div class="o_we_bg_filter bg-black-25"/>
+                            <div class="s_ecomm_categories_showcase_row d-flex">
+                                <div class="s_ecomm_categories_showcase_content d-flex flex-column justify-content-end text-start">
+                                    <h2 class="h4-fs">Vêtements</h2>
+                                    <p>
+                                        <a href="/shop" role="button" class="o_translate_inline btn btn-secondary">Tout afficher</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="s_masonry_block pt32 pb32 o_colored_level" data-vcss="001" data-vxml="001" data-snippet="s_masonry_block_images_template">
+                <div class="container-fluid">
+                    <div class="row o_grid_mode" data-row-count="8" style="gap: 30px;">
+                        <div class="o_grid_item o_cc o_cc5 g-height-8 g-col-lg-6 col-lg-6 shadow oe_img_bg o_bg_img_center justify-content-end o_colored_level o_bg_img_origin_border_box" data-name="Block" style="z-index: 1; grid-area: 1 / 1 / 9 / 7; background-image: url(&quot;/web/image/1457-a437f94c/552853370_122156057564762111_7160331153978373316_n.webp&quot;); --grid-item-padding-y: 32px; --grid-item-padding-x: 32px;" data-attachment-id="1455" data-format-mimetype="image/webp" data-resize-width="962" data-original-id="1455" data-original-src="/web/image/1455-88d0054d/552853370_122156057564762111_7160331153978373316_n.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                            <div class="o_we_bg_filter bg-black-50"><br/></div>
+                            <h1><b>La convivialité avant tout</b></h1>
+                        </div>
+                        <div class="o_grid_item o_cc o_cc5 g-height-8 g-col-lg-6 col-lg-6 justify-content-start shadow oe_img_bg o_bg_img_center o_colored_level o_bg_img_origin_border_box" data-name="Block" style="z-index: 2; grid-area: 1 / 7 / 9 / 13; background-image: url(&quot;/web/image/1458-b7364773/514267562_122141401280762111_1467273493007882739_n.webp&quot;); --grid-item-padding-y: 32px; --grid-item-padding-x: 32px;" data-attachment-id="1456" data-format-mimetype="image/webp" data-resize-width="962" data-original-id="1456" data-original-src="/web/image/1456-aec044ce/514267562_122141401280762111_1467273493007882739_n.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                            <div class="o_we_bg_filter bg-black-50"/>
+                            <h1><strong>L'équipement adapté</strong></h1>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="s_announcement_scroll s_announcement_scroll_direction_left s_announcement_scroll_hover_pause w-100 pt16 pb48 o_colored_level" style="--marquee-animation-speed: 5s;--marquee-item-font-size: 96" role="marquee" data-snippet="s_announcement_scroll" data-name="Défilement d’annonce">
+                <div class="s_announcement_scroll_marquee_container d-flex s_announcement_scroll_heading_family">
+                    <div class="o_not_editable s_announcement_scroll_marquee_item lh-1">Hoka - Altra - On - Osprey - Saucony - Salomon - BV Sport - </div>
+                </div>
+            </section>
+            <section class="s_image_title o_cc o_cc5 oe_img_bg pt32 pb32 o_full_screen_height o_colored_level o_bg_img_center o_bg_img_origin_border_box" style="background-image: url(&quot;/web/image/1461-39231e9d/651233549_122180440952762111_489011154437631520_n.webp&quot;); background-position: 50% 70%;" data-snippet="s_image_title" data-name="Image Titre" data-attachment-id="1459" data-format-mimetype="image/webp" data-resize-width="1440" data-original-id="1459" data-original-src="/web/image/1459-39231e9d/651233549_122180440952762111_489011154437631520_n.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                <div class="o_we_bg_filter bg-black-25"/>
+                <div class="container">
+                    <div class="row o_grid_mode" data-row-count="9">
+                        <div class="o_grid_item g-height-9 g-col-lg-8 col-lg-8 o_colored_level" style="--grid-item-padding-y: 32px; grid-area: 1 / 1 / 10 / 9; z-index: 1;">
+                            <h1 class="h3-fs" style="text-align: center;">Plongez au cœur de l'innovation et de la performance</h1>
+                        </div>
+                        <div class="o_grid_item g-height-3 g-col-lg-7 col-lg-7 o_colored_level" style="--grid-item-padding-y: 24px; grid-area: 7 / 6 / 10 / 13; z-index: 2;">
+                            <p class="lead" style="text-align: end;">Transformez votre pratique sportive avec notre nouvelle collection d'équipements, où la performance rencontre le style. Équipez-vous avec des produits alliant qualité et confort pour chaque activité.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="s_references_lite o_cc o_cc1 pt0 pb0 o_colored_level" data-snippet="s_references_lite" data-name="References Lite">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <div class="col-6 col-lg-2 pt16 pb16 o_colored_level">
+                            <a class="mx-auto" target="_blank"><img src="/web/image/1475-e0da757b/LogoAltra.webp" alt="" data-attachment-id="1463" class="img img-fluid mx-auto o_we_custom_image o_attachment_pending_record_id" data-format-mimetype="image/webp" data-resize-width="860" data-original-id="1463" data-original-src="/web/image/1463-e0da757b/LogoAltra.webp" data-mimetype-before-conversion="image/webp" data-mimetype="image/webp" loading="lazy"/></a>
+                        </div>
+                        <div class="col-6 col-lg-2 pt16 pb16 o_colored_level">
+                            <a class="mx-auto" target="_blank"><img src="/web/image/1476-96aa10de/LogoBVS.webp" alt="" data-attachment-id="1465" class="img img-fluid mx-auto o_we_custom_image o_attachment_pending_record_id" data-format-mimetype="image/webp" data-resize-width="860" data-original-id="1465" data-original-src="/web/image/1465-96aa10de/LogoBVS.webp" data-mimetype-before-conversion="image/webp" data-mimetype="image/webp" loading="lazy"/></a>
+                        </div>
+                        <div class="col-6 col-lg-2 pt16 pb16 o_colored_level">
+                            <a class="mx-auto" target="_blank"><img src="/web/image/1480-d8baf7ae/LogoHoka.webp" alt="" data-attachment-id="1467" class="img img-fluid mx-auto o_we_custom_image o_attachment_pending_record_id" data-format-mimetype="image/webp" data-resize-width="320" data-original-id="1467" data-original-src="/web/image/1467-d8baf7ae/LogoHoka.webp" data-mimetype-before-conversion="image/webp" data-mimetype="image/webp" loading="lazy"/></a>
+                        </div>
+                        <div class="col-6 col-lg-2 pt16 pb16 o_colored_level">
+                            <a class="mx-auto" target="_blank"><img src="/web/image/1478-a2d2fc6a/LogoOsprey.webp" alt="" data-attachment-id="1469" class="img img-fluid mx-auto o_we_custom_image o_attachment_pending_record_id" data-format-mimetype="image/webp" data-resize-width="320" data-original-id="1469" data-original-src="/web/image/1469-a2d2fc6a/LogoOsprey.webp" data-mimetype-before-conversion="image/webp" data-mimetype="image/webp" loading="lazy"/></a>
+                        </div>
+                        <div class="col-6 col-lg-2 pt16 pb16 o_colored_level">
+                            <a class="mx-auto" target="_blank"><img src="/web/image/1477-4d159ad6/LogoSalomon.webp" alt="" data-attachment-id="1471" class="img img-fluid mx-auto o_we_custom_image o_attachment_pending_record_id" data-format-mimetype="image/webp" data-resize-width="320" data-original-id="1471" data-original-src="/web/image/1471-4d159ad6/LogoSalomon.webp" data-mimetype-before-conversion="image/webp" data-mimetype="image/webp" loading="lazy"/></a>
+                        </div>
+                        <div class="col-6 col-lg-2 pt16 pb16 o_colored_level">
+                            <a class="mx-auto" target="_blank"><img src="/web/image/1479-9f2a0930/LogoSaucony.webp" alt="" data-attachment-id="1473" class="img img-fluid mx-auto o_we_custom_image o_attachment_pending_record_id" data-format-mimetype="image/webp" data-resize-width="320" data-original-id="1473" data-original-src="/web/image/1473-9f2a0930/LogoSaucony.webp" data-mimetype-before-conversion="image/webp" data-mimetype="image/webp" loading="lazy"/></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="s_opening_hours_alt oe_img_bg o_bg_img_center o_bg_img_origin_border_box o_colored_level" style="background-image: url(&quot;/web/image/1462-106306bc/547343169_122154151910762111_592628526142166195_n.webp&quot;);" data-snippet="s_opening_hours_alt" data-name="Opening Hours Alt" data-attachment-id="1460" data-format-mimetype="image/webp" data-resize-width="1670" data-original-id="1460" data-original-src="/web/image/1460-2e8d2e3e/547343169_122154151910762111_592628526142166195_n.jpg" data-mimetype-before-conversion="image/jpeg" data-mimetype="image/webp">
+                <div class="container-fluid">
+                    <div class="row o_grid_mode" data-row-count="14">
+                        <div class="o_grid_item o_cc o_cc5 g-height-4 g-col-lg-4 col-lg-4 o_colored_level" style="grid-area: 4 / 9 / 8 / 13; z-index: 1; --grid-item-padding-y: 32px; --grid-item-padding-x: 32px;">
+                            <h2 class="h3-fs">Contactez-nous dès maintenant</h2>
+                            <p><strong>altitudezeroarras@gmail.com</strong></p>
+                            <p class="lead">+33 7 43 46 21 72</p>
+                        </div>
+                        <div class="o_grid_item o_cc o_cc1 g-height-7 g-col-lg-4 col-lg-4 o_colored_level" style="grid-area: 8 / 9 / 15 / 13; z-index: 2; --grid-item-padding-y: 32px; --grid-item-padding-x: 32px;">
+                            <div class="row s_col_no_bgcolor">
+                                <div class="col-6 col-lg-6">
+                                    <p class="o_small-fs"><u>Lundi</u><br/>09:30 – 12:30, 14:00 – 18:30</p>
+                                    <p class="o_small-fs"><u>Mardi</u><br/>09:30 – 12:30, 14:00 – 18:30</p>
+                                    <p class="o_small-fs"><u>Mercredi</u><br/>09:30 – 12:30, 14:00 – 18:30</p>
+                                    <p class="o_small-fs"><u>Jeudi</u><br/>09:30 – 12:30, 14:00 – 18:30</p>
+                                </div>
+                                <div class="col-6 col-lg-6">
+                                    <p class="o_small-fs"><u>Vendredi</u><br/>09:30 – 12:30, 14:00 – 18:30</p>
+                                    <p class="o_small-fs"><u>Samedi</u><br/>09:30 – 12:30, 14:00 – 18:00</p>
+                                    <p class="o_small-fs"><u>Dimanche</u><br/>Fermé</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
         </div>
-
-        <div class="card">
-            <h3 class="fr">2 — Une question, un problème ?</h3>
-            <h3 class="en">2 — A question, a problem?</h3>
-
-            <p class="fr">
-                En boutique, du lundi au samedi, ou via nos réseaux sociaux et e‑mails, une équipe de passionnés est là pour vous accompagner.<br>
-                Vous nous retrouvez également sur de nombreux événements trail et running du secteur.
-            </p>
-
-            <p class="en">
-                In store, Monday to Saturday, or through our social networks and e‑mails, our team is here to help you.<br>
-                You’ll also find us at many trail and running events in the region.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3 class="fr">3 — S’il y a un doute, il n’y a pas de doute</h3>
-            <h3 class="en">3 — If there’s doubt, there’s no doubt</h3>
-
-            <p class="fr">
-                Après une analyse de foulée, validez votre choix grâce à un test terrain.<br>
-                Si, lors de la première sortie (6–7 km), la paire ne vous convient pas, nous la reprenons sans difficulté.
-            </p>
-
-            <p class="en">
-                After your gait analysis, validate your choice with a real-world test.<br>
-                If during your first run (6–7 km) the shoes don’t feel right, we’ll take them back without any issue.
-            </p>
-        </div>
-
-    </div>
-</div>
-
-<!-- ===================== SECTION: ANALYSE DE FOULÉE ===================== -->
-
-<div class="section">
-    <h2 class="fr">Analyse de foulée / biomécanique de course</h2>
-    <h2 class="en">Gait analysis / Running biomechanics</h2>
-
-    <p class="fr">
-        Ne vous posez plus de questions concernant le drop, le stack ou la pronation.<br>
-        Analyse de foulée gratuite et sans rendez‑vous pour réduire le risque de blessures.
-    </p>
-
-    <p class="en">
-        Stop worrying about drop, stack height or pronation.<br>
-        Free, no‑appointment gait analysis to help reduce injury risk.
-    </p>
-</div>
-
-<!-- ===================== SECTION: PRODUITS ===================== -->
-
-<div class="section">
-    <h2 class="fr">La perle rare pour chacun d’entre vous</h2>
-    <h2 class="en">The perfect pair for everyone</h2>
-
-    <p class="fr">
-        Plus de 50 références et plus de 500 paires disponibles en magasin.<br>
-        Nutrition, textile, montres, BD running… et bien plus encore.
-    </p>
-
-    <p class="en">
-        More than 50 shoe models and over 500 pairs available.<br>
-        Nutrition, apparel, sports watches, running comics… and much more.
-    </p>
-</div>
-
-<!-- ===================== SECTION: COMMUNAUTÉ ===================== -->
-
-<div class="section">
-    <h2 class="fr">Bien plus qu’un magasin, une envie de partager</h2>
-    <h2 class="en">More than a store — a desire to share</h2>
-
-    <p class="fr">
-        Tests produits, découvertes, sorties running… autant d’occasions pour échanger autour de notre passion commune.
-    </p>
-
-    <p class="en">
-        Product tests, discoveries, group runs… many opportunities to connect around our shared passion.
-    </p>
-</div>
-
-<!-- ===================== SECTION: À PROPOS ===================== -->
-
-<div class="section">
-    <h2 class="fr">À propos de nous</h2>
-    <h2 class="en">About us</h2>
-
-    <p class="fr">
-        Altitude Zero, c’est avant tout deux jeunes passionnés : Quentin et Melvin.<br>
-        Passionnés par la biomécanique de course et l’analyse de foulée, nous vous accueillons dans notre boutique d’Arras.
-    </p>
-
-    <p class="en">
-        Altitude Zero is the story of two young enthusiasts: Quentin and Melvin.<br>
-        Passionate about running biomechanics and gait analysis, we welcome you to our shop in Arras.
-    </p>
-</div>
-
-<footer>
-    © 2026 Altitude Zéro — Arras, Hauts‑de‑France
-</footer>
-
-</body>
-</html>
+    </t>
+</t>
