@@ -1,0 +1,13 @@
+name: KWA
+
+on:
+  schedule:
+    - cron: '0 0 */2 * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Odoo App
+        run: curl -s https://altitudezero.odoo.com/ > /dev/null
